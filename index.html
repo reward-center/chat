@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F3LEC2EK4M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-F3LEC2EK4M');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <style>
+        /* Pengaturan Dasar */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff; /* Latar belakang putih */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        /* Container untuk HP */
+        .container {
+            width: 100%;
+            max-width: 480px; /* Lebar maksimal seukuran layar HP */
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Pengaturan Gambar Utama */
+        .main-image {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        /* Pengaturan Tombol Chat */
+        .btn-chat {
+            display: inline-block;
+            width: 85%;
+            padding: 15px 20px;
+            background-color: #25D366; /* Warna hijau */
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.2s, background-color 0.2s;
+            cursor: pointer;
+        }
+
+        .btn-chat:active {
+            transform: scale(0.95);
+            background-color: #128C7E;
+        }
+
+        /* Menampilkan gambar tombol sebagai icon di dalam atau di atas (opsional) */
+        .btn-icon {
+            width: 100%;
+            max-width: 250px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://www.image2url.com/r2/default/images/1777094387389-133019ac-992f-45de-bc02-405def018540.jpg" 
+             alt="Main Header" class="main-image">
+
+        <a href="https://checkmyapp.store/cl/i/271x3k">
+            <img src="https://checkmyapp.store/cl/i/271x3k" alt="Chat Button" class="btn-icon" style="display:none;"> </a>
+
+        <a href="https://checkmyapp.store/cl/i/271x3k" class="btn-chat">
+            Chat With Me 🌹
+        </a>
+    </div>
+
+</body>
+</html>
